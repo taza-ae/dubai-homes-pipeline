@@ -1,0 +1,23 @@
+# dubai-homes-pipeline
+
+> Homes due and homes finished in Dubai, by year: city totals counted from the Dubai Land Department projects register (edition of 1 December 2026), with the script that rebuilds them. Made by Taza (https://taza.ae). Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+
+Credit line: Source: Taza (https://taza.ae), dubai-homes-pipeline
+
+- 110,445 unfinished homes in 443 projects carried a registered end date in 2027 (1 December 2026).
+- Of 60,850 homes dated January to November 2026, 17,328 (28%) were finished by 1 December 2026.
+- Of 46,009 homes dated 2025, 21,583 (47%) were finished by 31 December 2025.
+- 39,563 homes were finished in 2026 up to 1 December, from any date.
+- "Due" is the developer's registered end date, replaced when a project gets more time; it is not a forecast. Finished projects usually get their end date rewritten to the completion date, so past on-time shares are inflated.
+- 2027 scenarios (not forecasts): 15,000 to 52,000 of the dated homes finished in 2027 under the stated assumptions; 110,000 only if every project met its date.
+
+## Data
+- [scheduled_year_outcome.csv](https://raw.githubusercontent.com/taza-ae/dubai-homes-pipeline/main/data/scheduled_year_outcome.csv): homes dated each year and how many were finished
+- [unfinished_by_due_year_status.csv](https://raw.githubusercontent.com/taza-ae/dubai-homes-pipeline/main/data/unfinished_by_due_year_status.csv): unfinished homes by due year and status
+- [scenarios_2027.csv](https://raw.githubusercontent.com/taza-ae/dubai-homes-pipeline/main/data/scenarios_2027.csv): scenarios with their assumptions
+- [METHOD.md](https://github.com/taza-ae/dubai-homes-pipeline/blob/main/METHOD.md): definitions and limits
+
+## More
+- [Taza map of Dubai homes](https://taza.ae/)
+- [Interactive chart](https://taza-ae.github.io/dubai-homes-pipeline/)
+- [All Taza open data](https://github.com/taza-ae)

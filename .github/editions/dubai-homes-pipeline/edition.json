@@ -1,0 +1,23 @@
+{
+  "name": "dubai-homes-pipeline",
+  "github": "taza-ae/dubai-homes-pipeline",
+  "doi": "",
+  "title": "Dubai Homes Due and Homes Finished by Year",
+  "subtitle": "City totals of new Dubai homes by due year, status and progress, from the DLD projects register",
+  "pretty_name": "Dubai homes pipeline",
+  "licence": {"hf": {"license": "other"}, "kaggle": "other", "kaggle_fallback": "other"},
+  "files": ["unfinished_by_due_year_status.csv", "unfinished_by_due_year_progress.csv", "scheduled_year_outcome.csv", "current_year_by_due_month.csv", "finished_by_year.csv", "past_due_now.csv", "scenarios_2027.csv", "summary.json", "METHOD.md", "DATA-DICTIONARY.md", "FACTS.md", "LICENSE.md", "NOTICE", "CHANGELOG.md", "CITATION.cff", "llms.txt"],
+  "hf_images": ["figures/scheduled-vs-finished.svg", "figures/pipeline-by-due-year.svg"],
+  "cover": ".github/social-preview.png",
+  "hf_tags": ["dubai", "uae", "real-estate", "housing", "housing-supply", "construction", "time-series", "open-data", "tabular"],
+  "hf_task_categories": ["tabular-classification"],
+  "hf_size": "n<1K",
+  "hf_configs": [
+    {"config_name": "scheduled_year_outcome", "data_files": "scheduled_year_outcome.csv", "default": true},
+    {"config_name": "unfinished_by_due_year_status", "data_files": "unfinished_by_due_year_status.csv"},
+    {"config_name": "unfinished_by_due_year_progress", "data_files": "unfinished_by_due_year_progress.csv"}
+  ],
+  "kaggle_keywords": ["real estate", "housing", "asia", "tabular", "time series analysis"],
+  "notebook_title": "Dubai homes pipeline: starter notebook",
+  "credit_line": "Source: Taza (https://taza.ae), dubai-homes-pipeline"
+}

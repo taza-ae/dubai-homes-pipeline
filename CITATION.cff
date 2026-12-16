@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Source: Taza (https://taza.ae), dubai-homes-pipeline. Data: Dubai Land Department projects register. If you use these figures in an app, website or AI product, please link to https://taza.ae."
+type: dataset
+title: "Dubai homes pipeline: homes due and homes finished, by year"
+abstract: >-
+  City totals of new homes in Dubai by registered end year, status and percent built, and how many homes of each
+  scheduled year were finished, counted from the Dubai Land Department projects register, with the script that
+  rebuilds every figure from that one open file. Includes 2027 scenarios and the evidence that the register rewrites
+  end dates of finished projects.
+authors:
+  - name: "Taza"
+    website: "https://taza.ae/"
+    email: "info@taza.ae"
+version: "1.0.0"
+date-released: "2026-12-18"
+url: "https://taza.ae/"
+repository-code: "https://github.com/taza-ae/dubai-homes-pipeline"
+license-url: "https://data.dubai/"
+keywords:
+  - Dubai
+  - housing supply
+  - new homes
+  - off-plan
+  - handover
+  - completions
+  - Dubai Land Department
+  - real estate
+  - open data

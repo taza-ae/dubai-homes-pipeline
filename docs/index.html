@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dubai homes due and homes finished, by year | Taza</title>
+<meta name="description" content="How many new homes are due in Dubai each year, and how many get finished, counted from the Dubai Land Department projects register. City totals, scenarios, open data by Taza.">
+<link rel="canonical" href="https://taza-ae.github.io/dubai-homes-pipeline/">
+<style>
+:root{color-scheme:light;--bg:#f6f8fa;--card:#ffffff;--ink:#14202b;--ink2:#5b6b7a;--grid:#e3e8ed;--line:#d4dbe2;
+  --s1:#2a6fb0;--s2:#16a596;--s3:#f2753a;--lo:#a9c9e3;--hi:#2a6fb0;--past:#8a99a8;--accent:#0b3557}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#071624;--card:#0b1f33;--ink:#e8eef3;--ink2:#9fb0bf;--grid:#1d3349;--line:#25405a;
+  --s1:#4c8fd6;--s2:#1fb39b;--s3:#e36a35;--lo:#35587a;--hi:#4c8fd6;--past:#6b7c8c;--accent:#7fd6c2}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,"Helvetica Neue",Arial,sans-serif}
+main{max-width:980px;margin:0 auto;padding:28px 18px 60px}
+h1{font-size:30px;line-height:1.2;margin:0 0 10px}h2{font-size:21px;margin:0 0 4px}
+.lead{font-size:18px;margin:0 0 6px}.muted{color:var(--ink2)}.small{font-size:13.5px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 20px 14px;margin:18px 0}
+.big{font-size:44px;font-weight:800;letter-spacing:-.5px;line-height:1.05}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:14px 0 4px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.stat b{display:block;font-size:28px;line-height:1.1}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:9px;overflow:hidden;margin:8px 0}
+.seg button{background:none;border:0;padding:7px 12px;color:var(--ink);font:inherit;font-size:14px;cursor:pointer}
+.seg button.on{background:var(--accent);color:var(--card)}
+svg{display:block;width:100%;height:auto;overflow:visible}.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 -6px;padding:0 6px}.scroll svg{min-width:720px}svg text{fill:var(--ink2);font-size:14px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;margin:6px 0}.legend i{display:inline-block;width:13px;height:13px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+#tip{position:fixed;pointer-events:none;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:9px;padding:8px 10px;font-size:13.5px;box-shadow:0 6px 20px rgba(0,0,0,.15);opacity:0;transition:opacity .12s;max-width:260px;z-index:5}
+input[type=range]{width:100%;accent-color:var(--s1)}
+.scen{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.scen button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:20px;padding:6px 12px;font:inherit;font-size:14px;cursor:pointer}
+.scen button.on{border-color:var(--s1);box-shadow:inset 0 0 0 1px var(--s1)}
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:5px 8px;border-bottom:1px solid var(--grid);text-align:right}th:first-child,td:first-child{text-align:left}
+details summary{cursor:pointer;color:var(--ink2);font-size:14px;margin-top:6px}
+a{color:var(--s1)}footer{font-size:14px;color:var(--ink2);margin-top:28px}
+.bar{transition:y .6s cubic-bezier(.2,.8,.2,1),height .6s cubic-bezier(.2,.8,.2,1)}
+@media (prefers-reduced-motion:reduce){.bar{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<p class="small muted"><a href="https://taza.ae/">Taza</a> · open data · <a href="https://github.com/taza-ae/dubai-homes-pipeline">GitHub</a></p>
+<h1>Dubai homes due and homes finished, by year</h1>
+<p class="lead" id="answer"></p>
+<div class="stats" id="stats"></div>
+
+<section class="card">
+  <h2>Homes due each year, and what became of them</h2>
+  <p class="muted small" id="c1sub"></p>
+  <div class="seg" id="c1mode"><button class="on" data-m="end">Finished by 31 December</button><button data-m="now">Finished by today's file</button></div>
+  <div class="legend"><span><i style="background:var(--s1)"></i><span id="lg1">Finished by the end of that year</span></span><span><i style="background:var(--s2)"></i><span id="lg2">Finished later</span></span><span><i style="background:var(--s3)"></i>Not finished</span></div>
+  <div class="scroll"><svg id="c1" viewBox="0 0 900 360" aria-label="Stacked bars by scheduled year"></svg></div>
+  <h2 style="margin-top:18px;font-size:17px">Why older years look punctual</h2>
+  <p class="muted small">Share of finished projects whose registered end date is the same day as their completion date. When a project finishes, its end date is usually rewritten to match, a year or two later. Recent years have not been rewritten yet.</p>
+  <div class="scroll"><svg id="c1b" viewBox="0 0 900 150" aria-label="Share of finished projects whose end date equals completion date, by year"></svg></div>
+  <details><summary>Table</summary><div id="t1"></div></details>
+</section>
+
+<section class="card">
+  <h2 id="c3title"></h2>
+  <p class="muted small">Scenarios, not a forecast. Each one is an assumption about how much of next year's dated homes get finished during that year. Move the slider or pick one.</p>
+  <div class="scen" id="scen"></div>
+  <input type="range" id="rng" min="0" max="100" value="28" aria-label="Share of dated homes finished">
+  <p><span class="big" id="out"></span> <span class="muted" id="outsub"></span></p>
+  <p class="small muted" id="scendesc"></p>
+  <p class="small muted" id="other"></p>
+</section>
+
+<section class="card">
+  <h2>Unfinished homes by registered end date</h2>
+  <p class="muted small" id="c2sub"></p>
+  <div class="legend"><span><i style="background:var(--hi)"></i>25% built or more</span><span><i style="background:var(--lo)"></i>Under 25% built</span><span><i style="background:var(--past)"></i>Not split (few projects)</span></div>
+  <div class="scroll"><svg id="c2" viewBox="0 0 900 340" aria-label="Stacked bars of unfinished homes by due year"></svg></div>
+  <details><summary>Table</summary><div id="t2"></div></details>
+</section>
+
+<section class="card">
+  <h2>How to read this</h2>
+  <ul class="small">
+    <li><b>Due</b> means the end date a project carries in the Dubai Land Department register on the file date. It is the developer's registered date, not a forecast, and it is replaced when a project gets more time. The register keeps no old dates.</li>
+    <li><b>Homes</b> are the flats and villas declared for each project. A few are hotel rooms, offices or shops that the register counts as units.</li>
+    <li>Projects with a cancellation date on file are left out (<span id="canc"></span>). Projects that list no homes count as zero.</li>
+    <li>Figures are city totals. We publish no project, developer or area lists.</li>
+    <li>Taza helps let and sell homes in Dubai, so we have an interest in how new supply is read. These are plain counts from one open file that anyone can repeat with the script in the repository.</li>
+  </ul>
+</section>
+
+<footer>
+  <p>Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city. <a href="https://taza.ae/">taza.ae</a> · <a href="https://taza.ae/buy/">Buying a home in Dubai</a> · <a href="https://taza.ae/research/">Research</a> · <a href="https://taza.ae/data-sources/">Data sources</a></p>
+  <p>Data: Dubai Land Department, projects register, under the Dubai Data portal's Open Data Licence. Text and charts: CC BY 4.0. Credit: <i>Source: Taza (https://taza.ae), dubai-homes-pipeline</i>. For developer-level on-time records see <a href="https://dubaiunpacked.com/articles/dubai-developers-on-time-delivery-record">Dubai Unpacked</a>.</p>
+</footer>
+</main>
+<div id="tip"></div>
+<script src="data.js"></script>
+<script>
+(() => {
+const D = window.PIPE, S = D.summary, NS = "http://www.w3.org/2000/svg";
+const f = n => Math.round(n).toLocaleString("en-US"), pc = x => Math.round(x * 100) + "%";
+const ed = new Date(S.register_edition + "T00:00:00");
+const edText = ed.toLocaleDateString("en-GB", {day: "numeric", month: "long", year: "numeric"});
+const prevMonth = new Date(ed.getFullYear(), ed.getMonth() - 1, 1).toLocaleDateString("en-GB", {month: "long"});
+const cy = ed.getFullYear(), ny = S.next_year;
+const $ = id => document.getElementById(id);
+const tip = $("tip");
+function showTip(e, html) { tip.innerHTML = html; tip.style.opacity = 1; const x = Math.min(e.clientX + 14, innerWidth - 270); tip.style.left = x + "px"; tip.style.top = (e.clientY + 14) + "px"; }
+function hideTip() { tip.style.opacity = 0; }
+function el(tag, at, parent) { const n = document.createElementNS(NS, tag); for (const k in at) n.setAttribute(k, at[k]); if (parent) parent.appendChild(n); return n; }
+function txt(parent, x, y, s, at = {}) { const t = el("text", Object.assign({x, y}, at), parent); t.textContent = s; return t; }
+function scale(v) { for (const st of [5000, 10000, 20000, 25000, 50000]) { const top = Math.ceil(v / st) * st; if (top / st <= 6) return [top, st]; } return [v, v]; }
+function axis(svg, x0, x1, y0, y1, top, st, fmtv = f) { for (let v = 0; v <= top; v += st) { const y = y1 - (y1 - y0) * v / top; el("line", {x1: x0, x2: x1, y1: y, y2: y, stroke: "var(--grid)"}, svg); txt(svg, x0 - 8, y + 4, fmtv(v), {"text-anchor": "end"}); } }
+function table(rows, cols) { return "<table><tr>" + cols.map(c => `<th>${c[0]}</th>`).join("") + "</tr>" + rows.map(r => "<tr>" + cols.map(c => `<td>${c[1](r)}</td>`).join("") + "</tr>").join("") + "</table>"; }
+
+// headline
+const share = S.current_year_share_finished;
+$("answer").innerHTML = `On ${edText}, <b>${f(S.homes_dated_next_year_unfinished)} unfinished homes</b> in ${S.projects_dated_next_year_unfinished} projects carried a registered end date in ${ny}, and of the homes dated January to ${prevMonth} ${cy}, <b>${pc(share)}</b> were finished (Dubai Land Department projects register).`;
+$("stats").innerHTML = [
+  [f(S.homes_dated_next_year_unfinished), `unfinished homes dated ${ny}`],
+  [pc(share), `of homes dated Jan–${prevMonth.slice(0, 3)} ${cy} finished by ${edText}`],
+  [f(S.homes_finished_current_year_to_edition), `homes finished in ${cy} to ${edText}, from any date`],
+  [f(S.under_construction_past_date_homes), `homes in ${S.under_construction_past_date_projects} projects under construction and past their date`]
+].map(([a, b]) => `<div class="stat"><b>${a}</b><span class="muted small">${b}</span></div>`).join("");
+$("canc").textContent = `${S.unfinished_with_cancellation_date_projects} unfinished projects, ${f(S.unfinished_with_cancellation_date_homes)} homes`;
+
+// chart 1
+const R1 = D.scheduled_year_outcome.filter(r => +r.scheduled_year >= 2018);
+$("c1sub").textContent = `Homes in projects whose current registered end date falls in each year, by what the register shows on ${edText}. ${cy}: dates January to ${prevMonth}.`;
+let mode = "end";
+const c1 = $("c1"), W = 900, x0 = 62, x1 = 890, y0 = 16, y1 = 320;
+const [top1, st1] = scale(Math.max(...R1.map(r => +r.homes_scheduled)) * 1.08);
+axis(c1, x0, x1, y0, y1, top1, st1);
+const slot = (x1 - x0) / R1.length, bw = slot * .6, sy = v => (y1 - y0) * v / top1;
+const bars = R1.map((r, i) => {
+  const bx = x0 + i * slot + (slot - bw) / 2;
+  const g = el("g", {}, c1);
+  const segs = ["s1", "s2", "s3"].map(c => el("rect", {x: bx, y: y1, width: bw, height: 0, fill: `var(--${c})`, class: "bar", rx: 0}, g));
+  const lab = txt(c1, bx + bw / 2, y1 - 6, "", {"text-anchor": "middle", style: "font-weight:700;fill:var(--ink);font-size:14px"});
+  txt(c1, bx + bw / 2, y1 + 20, r.scheduled_year + (r.dates_to.endsWith("12-31") ? "" : "*"), {"text-anchor": "middle", style: "fill:var(--ink)"});
+  const hit = el("rect", {x: x0 + i * slot, y: y0, width: slot, height: y1 - y0, fill: "transparent"}, c1);
+  hit.addEventListener("mousemove", e => showTip(e, `<b>${r.scheduled_year}${r.dates_to.endsWith("12-31") ? "" : " (Jan–" + prevMonth.slice(0, 3) + ")"}</b><br>${f(r.homes_scheduled)} homes in ${r.projects} projects<br>Finished by 31 Dec: ${f(r.homes_finished_by_year_end)} (${pc(+r.share_finished_by_year_end)})<br>Finished by ${edText}: ${f(r.homes_finished_by_edition)} (${pc(+r.share_finished_by_edition)})<br>Not finished: ${f(r.homes_unfinished_at_edition)}`));
+  hit.addEventListener("mouseleave", hideTip);
+  return {r, segs, lab};
+});
+function draw1() {
+  $("lg1").textContent = mode === "end" ? "Finished by the end of that year" : `Finished by ${edText}`;
+  $("lg2").parentElement.style.display = mode === "end" ? "" : "none";
+  bars.forEach(({r, segs, lab}, i) => {
+    const a = mode === "end" ? +r.homes_finished_by_year_end : +r.homes_finished_by_edition;
+    const b = mode === "end" ? +r.homes_finished_by_edition - a : 0, c = +r.homes_unfinished_at_edition;
+    let y = y1;
+    [a, b, c].forEach((v, k) => { const h = sy(v); segs[k].setAttribute("height", Math.max(0, h - (k && h > 2 ? 2 : 0))); segs[k].setAttribute("y", y - h); y -= h; });
+    lab.setAttribute("y", y - 7);
+    lab.textContent = pc(mode === "end" ? +r.share_finished_by_year_end : +r.share_finished_by_edition);
+  });
+}
+$("c1mode").addEventListener("click", e => { const m = e.target.dataset.m; if (!m) return; mode = m; [...$("c1mode").children].forEach(b => b.classList.toggle("on", b.dataset.m === m)); draw1(); });
+// animate in when visible
+let shown = false;
+new IntersectionObserver(es => { if (es[0].isIntersecting && !shown) { shown = true; setTimeout(draw1, 80); } }, {threshold: .3}).observe(c1);
+// overwrite strip
+const F = D.finished_by_year.filter(r => +r.completion_year >= 2018);
+const c1b = $("c1b"), by1 = 120, by0 = 14;
+axis(c1b, x0, x1, by0, by1, 1, .5, v => pc(v));
+const slotb = (x1 - x0) / F.length;
+F.forEach((r, i) => {
+  const cx = x0 + i * slotb + slotb / 2, v = +r.share_projects_due_date_equals_completion_date, cyv = by1 - (by1 - by0) * v;
+  el("line", {x1: cx, x2: cx, y1: by1, y2: cyv, stroke: "var(--s1)", "stroke-width": 2}, c1b);
+  const c = el("circle", {cx, cy: cyv, r: 6, fill: "var(--s1)", stroke: "var(--card)", "stroke-width": 2}, c1b);
+  txt(c1b, cx, by1 + 20, r.completion_year + (r.counted_to.endsWith("12-31") ? "" : "*"), {"text-anchor": "middle", style: "fill:var(--ink)"});
+  txt(c1b, cx + 10, cyv - 6, pc(v), {style: "font-size:12px;fill:var(--ink)"});
+  const hit = el("rect", {x: cx - slotb / 2, y: 0, width: slotb, height: by1 + 4, fill: "transparent"}, c1b);
+  hit.addEventListener("mousemove", e => showTip(e, `<b>Finished in ${r.completion_year}</b><br>${r.projects} projects, ${f(r.homes_finished)} homes<br>End date equals completion date: ${pc(v)} of projects`));
+  hit.addEventListener("mouseleave", hideTip);
+});
+$("t1").innerHTML = table(D.scheduled_year_outcome, [["Year", r => r.scheduled_year], ["Projects", r => r.projects], ["Homes due", r => f(r.homes_scheduled)], ["Finished by 31 Dec", r => f(r.homes_finished_by_year_end)], ["Share", r => pc(+r.share_finished_by_year_end)], [`Finished by ${edText}`, r => f(r.homes_finished_by_edition)], ["Not finished", r => f(r.homes_unfinished_at_edition)], ["End = completion", r => pc(+r.share_finished_projects_due_date_equals_completion_date)]]);
+
+// scenarios
+$("c3title").textContent = `${ny}: how many of the ${f(S.homes_dated_next_year_unfinished)} dated homes might be finished?`;
+const SC = D["scenarios_" + ny];
+const rng = $("rng");
+function setShare(p, id) {
+  rng.value = p;
+  $("out").textContent = f(Math.round(S.homes_dated_next_year_unfinished * p / 100 / 1000) * 1000);
+  $("outsub").textContent = `homes, if ${p}% of the dated homes are finished in ${ny}`;
+  const s = SC.find(x => x.scenario === id);
+  $("scendesc").textContent = s ? `Scenario ${s.scenario}: ${s.assumption}.` : "Your own assumption.";
+  [...$("scen").children].forEach(b => b.classList.toggle("on", b.dataset.id === id));
+}
+SC.forEach(s => { const b = document.createElement("button"); b.dataset.id = s.scenario; b.textContent = `${s.scenario} · ${pc(+s.share_of_dated_homes)}`; b.title = s.assumption; b.onclick = () => setShare(Math.round(+s.share_of_dated_homes * 100), s.scenario); $("scen").appendChild(b); });
+rng.oninput = () => setShare(+rng.value, null);
+setShare(Math.round(+SC[0].share_of_dated_homes * 100), "A");
+$("other").textContent = `Homes with other dates also get finished: in ${cy} to ${edText}, ${f(S.homes_finished_current_year_to_edition)} homes were finished, of which only ${f(S.current_year_dated_homes_finished)} carried a ${cy} date. So these scenarios are not a count of all homes finished in ${ny}.`;
+
+// chart 2
+const P = D.unfinished_by_due_year_progress, years = [...new Set(P.map(r => r.due_year))];
+$("c2sub").textContent = `Homes in projects not finished on ${edText}, by registered end date and by how far built they are.`;
+const c2 = $("c2"), y1b = 300;
+const tots = Object.fromEntries(years.map(y => [y, P.filter(r => r.due_year === y).reduce((s, r) => s + +r.homes, 0)]));
+const [top2, st2] = scale(Math.max(...Object.values(tots)) * 1.08);
+axis(c2, x0, x1, y0, y1b, top2, st2);
+const slot2 = (x1 - x0) / years.length, bw2 = slot2 * .6, sy2 = v => (y1b - y0) * v / top2;
+function split(rs) { let lo = 0, hi = 0; for (const r of rs) { const [a, z] = (r.percent_built + "-" + r.percent_built).split("-").map(Number); if (z < 25) lo += +r.homes; else if (a >= 25) hi += +r.homes; else return null; } return [lo, hi]; }
+const label = y => y === "no_date" ? "No date" : y.replace("_or_earlier", " or earlier").replace("_or_later", "+");
+years.forEach((y, i) => {
+  const bx = x0 + i * slot2 + (slot2 - bw2) / 2, rs = P.filter(r => r.due_year === y), sp = split(rs);
+  if (!sp) el("rect", {x: bx, y: y1b - sy2(tots[y]), width: bw2, height: sy2(tots[y]), fill: "var(--past)", rx: 3}, c2);
+  else { el("rect", {x: bx, y: y1b - sy2(sp[1]), width: bw2, height: sy2(sp[1]), fill: "var(--hi)"}, c2); el("rect", {x: bx, y: y1b - sy2(tots[y]), width: bw2, height: Math.max(0, sy2(sp[0]) - 2), fill: "var(--lo)"}, c2); }
+  txt(c2, bx + bw2 / 2, y1b - sy2(tots[y]) - 7, f(Math.round(tots[y] / 100) * 100), {"text-anchor": "middle", style: "font-weight:700;fill:var(--ink)"});
+  txt(c2, bx + bw2 / 2, y1b + 20, label(y), {"text-anchor": "middle", style: "fill:var(--ink)"});
+  const hit = el("rect", {x: x0 + i * slot2, y: y0, width: slot2, height: y1b - y0, fill: "transparent"}, c2);
+  hit.addEventListener("mousemove", e => showTip(e, `<b>${label(y)}</b><br>${f(tots[y])} homes, ${rs.reduce((s, r) => s + +r.projects, 0)} projects<br>` + rs.map(r => `${r.percent_built}% built: ${f(r.homes)}`).join("<br>")));
+  hit.addEventListener("mouseleave", hideTip);
+});
+$("t2").innerHTML = table(D.unfinished_by_due_year_status, [["Due", r => label(r.due_year)], ["Status", r => r.status.replace(/_/g, " ")], ["Projects", r => r.projects], ["Homes", r => f(r.homes)], ["Flats", r => f(r.flats)], ["Villas", r => f(r.villas)]]);
+})();
+</script>
+</body>
+</html>

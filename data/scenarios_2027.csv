@@ -1,0 +1,6 @@
+scenario,assumption,share_of_dated_homes,homes_rounded
+A,like the homes dated January to November 2026: 28% finished by 1 December,0.285,31000
+B,like the homes dated 2025: 47% finished by 31 December 2025,0.469,52000
+C,only the homes in projects already at least 50% built are finished,0.132,15000
+D,only the homes in projects already at least 25% built are finished,0.386,43000
+E,every project finishes by its registered date (has not happened in any year on file),1.000,110000
