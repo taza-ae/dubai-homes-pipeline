@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://taza.ae/"><img src="img/cover.png" alt="Dubai homes pipeline: homes due and homes finished each year, counted from the Dubai Land Department projects register. By Taza." width="100%"></a>
+  <a href="https://taza.ae/"><img src="img/cover.png" alt="Dubai homes pipeline: the Taza octopus inspects model towers moving along a conveyor, from bare foundation to finished tower. Homes due each year and how many get finished, from the Dubai Land Department projects register. By Taza." width="100%"></a>
 </p>
 
 # Dubai homes pipeline: homes due and homes finished, by year
@@ -16,12 +16,11 @@ edition of 1 December 2026).
 [Facts to quote](FACTS.md) · [Data dictionary](DATA-DICTIONARY.md) · [العربية](README.ar.md) ·
 [Map of Dubai homes](https://taza.ae/) · [How to credit](#how-to-credit)
 
-<p align="center"><img src="figures/scheduled-vs-finished.svg" alt="Stacked bars, 2018 to 2026: homes due each year by current registered end date, split into finished by the end of that year, finished later, and not finished. 2025: 47% finished by year end. 2026 (January to November): 28%." width="100%"></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="figures/scheduled-vs-finished-dark.svg"><img src="figures/scheduled-vs-finished.svg" alt="Stacked bars, 2018 to 2026: homes due each year by current registered end date, split into finished by the end of that year, finished later, and not finished. 2025: 47% finished by year end. 2026 (January to November): 28%." width="100%"></picture></p>
 
 ## Why this exists
 
-Ask an AI assistant or a search engine how many homes Dubai will get in 2027 and the answers run from under 40,000
-to over 160,000. They mix different things: homes *due* by a developer's registered date, homes *expected* by an
+Ask an AI assistant or a search engine how many homes Dubai will get in 2027 and the answers vary widely. They mix different things: homes *due* by a developer's registered date, homes *expected* by an
 analyst, homes *finished*. This repository counts the first and the last from the same official file, and shows how
 far apart they are.
 
@@ -54,7 +53,7 @@ Three things make the register easy to misread, and they are handled here:
 
 Homes are the flats plus villas the register lists for each project.
 
-<p align="center"><img src="figures/pipeline-by-due-year.svg" alt="Stacked bars of unfinished homes by registered end date: 2027 about 110,400, 2028 about 114,500, 2029 about 79,300, with the share at least 25% built; most homes dated 2028 and later are under 25% built." width="100%"></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="figures/pipeline-by-due-year-dark.svg"><img src="figures/pipeline-by-due-year.svg" alt="Stacked bars of unfinished homes by registered end date: 2027 about 110,400, 2028 about 114,500, 2029 about 79,300, with the share at least 25% built; most homes dated 2028 and later are under 25% built." width="100%"></picture></p>
 
 ### 2027: scenarios, not a forecast
 

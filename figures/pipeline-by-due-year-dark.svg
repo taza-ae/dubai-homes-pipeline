@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">
+<title>Unfinished Dubai homes by registered end date</title>
+<rect width="1200" height="675" fill="#0d1117"/>
+<text x="56" y="64" font-size="30" font-weight="700" fill="#e6edf3">Unfinished Dubai homes by registered end date</text>
+<text x="56" y="98" font-size="18" fill="#9fb0bf">Homes in projects not finished on 1 December 2026, by how far built they are</text>
+<line x1="120" x2="1150" y1="560.0" y2="560.0" stroke="#22364b" stroke-width="1"/>
+<text x="110" y="565.0" font-size="15" fill="#9fb0bf" text-anchor="end">0</text>
+<line x1="120" x2="1150" y1="501.4" y2="501.4" stroke="#22364b" stroke-width="1"/>
+<text x="110" y="506.4" font-size="15" fill="#9fb0bf" text-anchor="end">20,000</text>
+<line x1="120" x2="1150" y1="442.9" y2="442.9" stroke="#22364b" stroke-width="1"/>
+<text x="110" y="447.9" font-size="15" fill="#9fb0bf" text-anchor="end">40,000</text>
+<line x1="120" x2="1150" y1="384.3" y2="384.3" stroke="#22364b" stroke-width="1"/>
+<text x="110" y="389.3" font-size="15" fill="#9fb0bf" text-anchor="end">60,000</text>
+<line x1="120" x2="1150" y1="325.7" y2="325.7" stroke="#22364b" stroke-width="1"/>
+<text x="110" y="330.7" font-size="15" fill="#9fb0bf" text-anchor="end">80,000</text>
+<line x1="120" x2="1150" y1="267.1" y2="267.1" stroke="#22364b" stroke-width="1"/>
+<text x="110" y="272.1" font-size="15" fill="#9fb0bf" text-anchor="end">100,000</text>
+<line x1="120" x2="1150" y1="208.6" y2="208.6" stroke="#22364b" stroke-width="1"/>
+<text x="110" y="213.6" font-size="15" fill="#9fb0bf" text-anchor="end">120,000</text>
+<line x1="120" x2="1150" y1="150.0" y2="150.0" stroke="#22364b" stroke-width="1"/>
+<text x="110" y="155.0" font-size="15" fill="#9fb0bf" text-anchor="end">140,000</text>
+<path d="M141.7,560.0 V545.1 Q141.7,541.1 145.7,541.1 H208.7 Q212.7,541.1 212.7,545.1 V560.0 Z" fill="#6b7c8c"/>
+<text x="177.2" y="531.1" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="middle">6,400</text>
+<text x="177.2" y="586" font-size="15" fill="#e6edf3" text-anchor="middle">2024 or earlier</text>
+<rect x="256.2" y="512.9" width="71.0" height="47.1" fill="#4c8fd6"/>
+<text x="291.7" y="502.4" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="middle">16,300</text>
+<text x="291.7" y="586" font-size="15" fill="#e6edf3" text-anchor="middle">2025</text>
+<rect x="370.6" y="394.7" width="71.0" height="165.3" fill="#4c8fd6"/>
+<path d="M370.6,394.7 V386.1 Q370.6,382.1 374.6,382.1 H437.6 Q441.6,382.1 441.6,386.1 V394.7 Z" fill="#35587a"/>
+<text x="406.1" y="371.1" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="middle">61,100</text>
+<text x="406.1" y="586" font-size="15" fill="#e6edf3" text-anchor="middle">2026</text>
+<rect x="485.1" y="435.1" width="71.0" height="124.9" fill="#4c8fd6"/>
+<path d="M485.1,435.1 V241.6 Q485.1,237.6 489.1,237.6 H552.0 Q556.0,237.6 556.0,241.6 V435.1 Z" fill="#35587a"/>
+<text x="520.6" y="226.6" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="middle">110,400</text>
+<text x="520.6" y="586" font-size="15" fill="#e6edf3" text-anchor="middle">2027</text>
+<rect x="599.5" y="517.4" width="71.0" height="42.6" fill="#4c8fd6"/>
+<path d="M599.5,517.4 V229.7 Q599.5,225.7 603.5,225.7 H666.5 Q670.5,225.7 670.5,229.7 V517.4 Z" fill="#35587a"/>
+<text x="635.0" y="214.7" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="middle">114,500</text>
+<text x="635.0" y="586" font-size="15" fill="#e6edf3" text-anchor="middle">2028</text>
+<rect x="714.0" y="543.8" width="71.0" height="16.2" fill="#4c8fd6"/>
+<path d="M714.0,543.8 V332.6 Q714.0,328.6 718.0,328.6 H780.9 Q784.9,328.6 784.9,332.6 V543.8 Z" fill="#35587a"/>
+<text x="749.4" y="317.6" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="middle">79,300</text>
+<text x="749.4" y="586" font-size="15" fill="#e6edf3" text-anchor="middle">2029</text>
+<path d="M828.4,560.0 V445.1 Q828.4,441.1 832.4,441.1 H895.4 Q899.4,441.1 899.4,445.1 V560.0 Z" fill="#35587a"/>
+<text x="863.9" y="430.1" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="middle">40,900</text>
+<text x="863.9" y="586" font-size="15" fill="#e6edf3" text-anchor="middle">2030</text>
+<path d="M942.9,560.0 V541.8 Q942.9,537.8 946.9,537.8 H1009.8 Q1013.8,537.8 1013.8,541.8 V560.0 Z" fill="#35587a"/>
+<text x="978.3" y="526.8" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="middle">7,900</text>
+<text x="978.3" y="586" font-size="15" fill="#e6edf3" text-anchor="middle">2031+</text>
+<rect x="1057.3" y="431.2" width="71.0" height="128.8" fill="#4c8fd6"/>
+<path d="M1057.3,431.2 V398.7 Q1057.3,394.7 1061.3,394.7 H1124.3 Q1128.3,394.7 1128.3,398.7 V431.2 Z" fill="#35587a"/>
+<text x="1092.8" y="383.7" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="middle">56,800</text>
+<text x="1092.8" y="586" font-size="15" fill="#e6edf3" text-anchor="middle">No date</text>
+<rect x="120" y="601" width="16" height="16" rx="3" fill="#4c8fd6"/>
+<text x="144" y="614" font-size="16" fill="#e6edf3">25% built or more</text>
+<rect x="331" y="601" width="16" height="16" rx="3" fill="#35587a"/>
+<text x="355" y="614" font-size="16" fill="#e6edf3">Under 25% built</text>
+<rect x="524" y="601" width="16" height="16" rx="3" fill="#6b7c8c"/>
+<text x="548" y="614" font-size="16" fill="#e6edf3">Not split (few projects)</text>
+<text x="56" y="647" font-size="14" fill="#9fb0bf">Homes = flats + villas declared for each project. An end date is the registered date, not a forecast. Projects with a cancellation date are left out.</text>
+<text x="56" y="667" font-size="14" fill="#9fb0bf">Source: Dubai Land Department projects register; Taza (taza.ae)</text>
+</svg>

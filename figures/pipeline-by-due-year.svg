@@ -51,12 +51,12 @@
 <path d="M1057.3,431.2 V398.7 Q1057.3,394.7 1061.3,394.7 H1124.3 Q1128.3,394.7 1128.3,398.7 V431.2 Z" fill="#a9c9e3"/>
 <text x="1092.8" y="383.7" font-size="15" font-weight="700" fill="#14202b" text-anchor="middle">56,800</text>
 <text x="1092.8" y="586" font-size="15" fill="#14202b" text-anchor="middle">No date</text>
-<rect x="120" y="593" width="16" height="16" rx="3" fill="#2a6fb0"/>
-<text x="144" y="606" font-size="16" fill="#14202b">25% built or more</text>
-<rect x="331" y="593" width="16" height="16" rx="3" fill="#a9c9e3"/>
-<text x="355" y="606" font-size="16" fill="#14202b">Under 25% built</text>
-<rect x="524" y="593" width="16" height="16" rx="3" fill="#8a99a8"/>
-<text x="548" y="606" font-size="16" fill="#14202b">Not split (few projects)</text>
-<text x="56" y="642" font-size="14" fill="#5b6b7a">Homes = flats + villas declared for each project. An end date is the registered date, not a forecast. Projects with a cancellation date are left out.</text>
-<text x="56" y="663" font-size="14" fill="#5b6b7a">Source: Dubai Land Department projects register; Taza (taza.ae)</text>
+<rect x="120" y="601" width="16" height="16" rx="3" fill="#2a6fb0"/>
+<text x="144" y="614" font-size="16" fill="#14202b">25% built or more</text>
+<rect x="331" y="601" width="16" height="16" rx="3" fill="#a9c9e3"/>
+<text x="355" y="614" font-size="16" fill="#14202b">Under 25% built</text>
+<rect x="524" y="601" width="16" height="16" rx="3" fill="#8a99a8"/>
+<text x="548" y="614" font-size="16" fill="#14202b">Not split (few projects)</text>
+<text x="56" y="647" font-size="14" fill="#5b6b7a">Homes = flats + villas declared for each project. An end date is the registered date, not a forecast. Projects with a cancellation date are left out.</text>
+<text x="56" y="667" font-size="14" fill="#5b6b7a">Source: Dubai Land Department projects register; Taza (taza.ae)</text>
 </svg>

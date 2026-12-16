@@ -10,6 +10,9 @@ DATA, FIG, DOCS = (os.path.join(ROOT, d) for d in ("data", "figures", "docs"))
 ON_TIME, LATER, OPEN = "#2a6fb0", "#16a596", "#f2753a"     # validated: light surface, CVD-safe
 LOW, HIGH, PAST = "#a9c9e3", "#2a6fb0", "#8a99a8"
 INK, INK2, GRID = "#14202b", "#5b6b7a", "#e3e8ed"
+SURFACE, SUFFIX = "#ffffff", ""
+DARK = dict(ON_TIME="#4c8fd6", LATER="#1fb39b", OPEN="#e36a35", LOW="#35587a", HIGH="#4c8fd6", PAST="#6b7c8c",
+            INK="#e6edf3", INK2="#9fb0bf", GRID="#22364b", SURFACE="#0d1117", SUFFIX="-dark")   # validated on dark
 FONT = "font-family=\"Inter, 'Helvetica Neue', Arial, sans-serif\""
 
 
@@ -39,7 +42,7 @@ def nice_scale(v):
 def frame(title, sub, w=1200, h=675):
     return [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" {FONT}>',
             f'<title>{title}</title>',
-            f'<rect width="{w}" height="{h}" fill="#ffffff"/>',
+            f'<rect width="{w}" height="{h}" fill="{SURFACE}"/>',
             f'<text x="56" y="64" font-size="30" font-weight="700" fill="{INK}">{title}</text>',
             f'<text x="56" y="98" font-size="18" fill="{INK2}">{sub}</text>']
 
@@ -98,13 +101,13 @@ def scheduled_chart(S):
                  f'text-anchor="middle">{int(share * 100 + 0.5)}%</text>')
         lab = x["scheduled_year"] + ("*" if x["dates_to"][5:] != "12-31" else "")
         o.append(f'<text x="{bx + w / 2:.1f}" y="{y1 + 26}" font-size="16" fill="{INK}" text-anchor="middle">{lab}</text>')
-    legend(o, [("Finished by the end of that year", ON_TIME), ("Finished later", LATER), ("Not finished", OPEN)], 120, 606)
-    o.append(f'<text x="56" y="642" font-size="14" fill="{INK2}">% = share of the year\'s homes finished by 31 December. '
+    legend(o, [("Finished by the end of that year", ON_TIME), ("Finished later", LATER), ("Not finished", OPEN)], 120, 614)
+    o.append(f'<text x="56" y="647" font-size="14" fill="{INK2}">% = share of the year\'s homes finished by 31 December. '
              f'* {S["cur_year"]}: dates January to {S["cur_month_name"]}, finished by {S["edition_text"]}.</text>')
-    o.append(f'<text x="56" y="663" font-size="14" fill="{INK2}">Finished projects usually get their end date rewritten to the completion date, '
+    o.append(f'<text x="56" y="667" font-size="14" fill="{INK2}">Finished projects usually get their end date rewritten to the completion date, '
              'so older years look punctual. Source: Dubai Land Department projects register; Taza (taza.ae)</text>')
     o.append("</svg>")
-    save(os.path.join(FIG, "scheduled-vs-finished.svg"), "\n".join(o) + "\n")
+    save(os.path.join(FIG, f"scheduled-vs-finished{SUFFIX}.svg"), "\n".join(o) + "\n")
 
 
 def split25(rs):
@@ -148,12 +151,12 @@ def pipeline_chart(S):
                  f'fill="{INK}" text-anchor="middle">{fmt(round(tots[yg], -2))}</text>')
         lab = names.get(yg, yg.replace("_or_earlier", " or earlier").replace("_or_later", "+"))
         o.append(f'<text x="{bx + w / 2:.1f}" y="{y1 + 26}" font-size="15" fill="{INK}" text-anchor="middle">{lab}</text>')
-    legend(o, [("25% built or more", HIGH), ("Under 25% built", LOW), ("Not split (few projects)", PAST)], 120, 606)
-    o.append(f'<text x="56" y="642" font-size="14" fill="{INK2}">Homes = flats + villas declared for each project. '
+    legend(o, [("25% built or more", HIGH), ("Under 25% built", LOW), ("Not split (few projects)", PAST)], 120, 614)
+    o.append(f'<text x="56" y="647" font-size="14" fill="{INK2}">Homes = flats + villas declared for each project. '
              'An end date is the registered date, not a forecast. Projects with a cancellation date are left out.</text>')
-    o.append(f'<text x="56" y="663" font-size="14" fill="{INK2}">Source: Dubai Land Department projects register; Taza (taza.ae)</text>')
+    o.append(f'<text x="56" y="667" font-size="14" fill="{INK2}">Source: Dubai Land Department projects register; Taza (taza.ae)</text>')
     o.append("</svg>")
-    save(os.path.join(FIG, "pipeline-by-due-year.svg"), "\n".join(o) + "\n")
+    save(os.path.join(FIG, f"pipeline-by-due-year{SUFFIX}.svg"), "\n".join(o) + "\n")
 
 
 def main():
@@ -163,6 +166,9 @@ def main():
     S["edition_text"] = f"{ed.day} {ed.strftime('%B %Y')}"
     S["cur_year"] = ed.year
     S["cur_month_name"] = dt.date(ed.year, ed.month - 1, 1).strftime("%B")
+    scheduled_chart(S)
+    pipeline_chart(S)
+    globals().update(DARK)          # the same charts for GitHub's dark theme
     scheduled_chart(S)
     pipeline_chart(S)
     page = {"summary": S}

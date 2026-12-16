@@ -58,12 +58,12 @@
 <path d="M1057.3,458.5 V208.6 Q1057.3,204.6 1061.3,204.6 H1124.3 Q1128.3,204.6 1128.3,208.6 V458.5 Z" fill="#f2753a"/>
 <text x="1092.8" y="193.6" font-size="16" font-weight="700" fill="#14202b" text-anchor="middle">28%</text>
 <text x="1092.8" y="586" font-size="16" fill="#14202b" text-anchor="middle">2026*</text>
-<rect x="120" y="593" width="16" height="16" rx="3" fill="#2a6fb0"/>
-<text x="144" y="606" font-size="16" fill="#14202b">Finished by the end of that year</text>
-<rect x="466" y="593" width="16" height="16" rx="3" fill="#16a596"/>
-<text x="490" y="606" font-size="16" fill="#14202b">Finished later</text>
-<rect x="650" y="593" width="16" height="16" rx="3" fill="#f2753a"/>
-<text x="674" y="606" font-size="16" fill="#14202b">Not finished</text>
-<text x="56" y="642" font-size="14" fill="#5b6b7a">% = share of the year's homes finished by 31 December. * 2026: dates January to November, finished by 1 December 2026.</text>
-<text x="56" y="663" font-size="14" fill="#5b6b7a">Finished projects usually get their end date rewritten to the completion date, so older years look punctual. Source: Dubai Land Department projects register; Taza (taza.ae)</text>
+<rect x="120" y="601" width="16" height="16" rx="3" fill="#2a6fb0"/>
+<text x="144" y="614" font-size="16" fill="#14202b">Finished by the end of that year</text>
+<rect x="466" y="601" width="16" height="16" rx="3" fill="#16a596"/>
+<text x="490" y="614" font-size="16" fill="#14202b">Finished later</text>
+<rect x="650" y="601" width="16" height="16" rx="3" fill="#f2753a"/>
+<text x="674" y="614" font-size="16" fill="#14202b">Not finished</text>
+<text x="56" y="647" font-size="14" fill="#5b6b7a">% = share of the year's homes finished by 31 December. * 2026: dates January to November, finished by 1 December 2026.</text>
+<text x="56" y="667" font-size="14" fill="#5b6b7a">Finished projects usually get their end date rewritten to the completion date, so older years look punctual. Source: Dubai Land Department projects register; Taza (taza.ae)</text>
 </svg>
