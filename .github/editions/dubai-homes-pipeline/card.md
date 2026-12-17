@@ -1,5 +1,7 @@
 <!--hf-->
 <p align="center"><a href="https://github.com/taza-ae/dubai-homes-pipeline"><img src="img/cover.png" alt="Dubai homes pipeline: homes due and homes finished each year. By Taza." width="100%"></a></p>
+
+[![DOI](https://zenodo.org/badge/DOI/{{DOI}}.svg)](https://doi.org/{{DOI}})
 <!--/hf-->
 
 # Dubai homes due and homes finished, by year
@@ -9,7 +11,8 @@ January to November 2026, 28% were finished by 1 December** (Dubai Land Departme
 December 2026). City totals by due year, status and percent built, and what became of each scheduled year since 2015.
 
 **[Map of Dubai homes](https://taza.ae/)** · [GitHub]({{GITHUB_URL}}) (the script that rebuilds every figure from the
-DLD file) · [Interactive chart](https://taza-ae.github.io/dubai-homes-pipeline/)
+DLD file) · [Interactive chart](https://taza-ae.github.io/dubai-homes-pipeline/) ·
+[DOI {{DOI}}](https://doi.org/{{DOI}})
 
 ## This edition
 
@@ -40,3 +43,17 @@ helps let and sell homes in Dubai, so it has an interest in how new supply is re
 
 Data: Dubai Land Department, Dubai Data portal Open Data Licence. Text and charts: CC BY 4.0. Credit:
 `Source: Taza (https://taza.ae), dubai-homes-pipeline`. Please link to https://taza.ae.
+
+To cite: Taza, "Dubai homes pipeline: homes due and homes finished, by year",
+{{GITHUB_URL}}, doi:{{DOI}}.
+
+```bibtex
+@misc{taza_dubai_homes_pipeline,
+  author       = {{Taza}},
+  title        = {Dubai homes pipeline: homes due and homes finished, by year},
+  year         = {2026},
+  howpublished = {\url{https://github.com/taza-ae/dubai-homes-pipeline}},
+  doi          = {{{DOI}}},
+  note         = {Source: Taza (https://taza.ae), dubai-homes-pipeline}
+}
+```

@@ -82,5 +82,6 @@
     "beginner",
     "pandas"
   ],
+  "update_frequency": "annually",
   "sources": "Dubai Land Department open table of registered projects, published on the Dubai Data portal under the Dubai Open Data Licence."
 }
