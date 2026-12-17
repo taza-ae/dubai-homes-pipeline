@@ -150,7 +150,8 @@ repeat.
 
 ## Also on
 
-Hugging Face and Kaggle editions are planned; links will be added here when they are live.
+[Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-homes-pipeline) ·
+[Kaggle](https://www.kaggle.com/datasets/tazaae/dubai-homes-pipeline)
 
 ## More open data from Taza
 

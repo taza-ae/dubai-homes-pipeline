@@ -1,14 +1,60 @@
 {
   "title": "Dubai homes pipeline: homes due and homes finished, by year",
   "upload_type": "dataset",
-  "description": "<p>City totals of new homes in Dubai by registered end year, status and percent built, and how many homes of each scheduled year were finished, counted from the Dubai Land Department projects register (edition of 1 December 2026), with the script that rebuilds every figure from that one open file.</p><p>Made by Taza (https://taza.ae), a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city. Data under the Dubai Data portal's Open Data Licence; text and charts CC BY 4.0; code MIT. The Dubai Land Department has not reviewed or endorsed this work.</p>",
-  "creators": [{"name": "Taza"}],
+  "description": "<p>City totals of new homes in Dubai by registered end year, status and percent built, and how many homes of each scheduled year were finished, counted from the Dubai Land Department projects register, with the script that rebuilds every figure from that one open file.</p><p>Data under the Dubai Data portal's Open Data Licence; text and charts CC BY 4.0; code MIT. The Dubai Land Department has not reviewed or endorsed this work.</p><p><a href=\"https://taza.ae/\">Taza</a> is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.</p>",
+  "creators": [
+    {
+      "name": "Taza"
+    }
+  ],
   "license": "other-open",
   "access_right": "open",
   "language": "eng",
-  "keywords": ["Dubai", "UAE", "housing supply", "new homes", "off-plan", "handover", "Dubai Land Department", "open data"],
+  "keywords": [
+    "Dubai",
+    "UAE",
+    "housing supply",
+    "new homes",
+    "off-plan",
+    "handover",
+    "Dubai Land Department",
+    "open data"
+  ],
   "related_identifiers": [
-    {"identifier": "https://github.com/taza-ae/dubai-growth", "relation": "isSupplementedBy", "resource_type": "dataset"},
-    {"identifier": "https://github.com/taza-ae/dubai-net-rental-yields", "relation": "isSupplementedBy", "resource_type": "dataset"}
+    {
+      "identifier": "https://github.com/taza-ae/dubai-growth",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://github.com/taza-ae/dubai-net-rental-yields",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://taza-ae.github.io/dubai-homes-pipeline/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://huggingface.co/datasets/taza-ae/dubai-homes-pipeline",
+      "relation": "isVariantFormOf",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://www.kaggle.com/datasets/tazaae/dubai-homes-pipeline",
+      "relation": "isVariantFormOf",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://taza.ae/open-data/",
+      "relation": "isPartOf",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/taza-ae",
+      "relation": "isPartOf",
+      "resource_type": "other"
+    }
   ]
 }
