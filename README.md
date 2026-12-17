@@ -4,9 +4,9 @@
 
 # Dubai homes pipeline: homes due and homes finished, by year
 
-How many new homes are due in Dubai each year, and how many actually get finished, counted from the Dubai Land
-Department (DLD) projects register. City totals by year, status and how far built, with the script that rebuilds every
-figure from one open file.
+How many new homes are due in Dubai each year (by the developer's registered end date, not a forecast), and how many
+actually get finished, counted from the Dubai Land Department (DLD) projects register. City totals by year, status and
+how far built, with the script that rebuilds every figure from one open file.
 
 **On 1 December 2026, 110,445 unfinished homes in 443 projects carried a registered end date in 2027, and of the
 60,850 homes dated January to November 2026, 28% (17,328) were finished by 1 December** (DLD projects register,

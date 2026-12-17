@@ -13,7 +13,7 @@ output.
 ## Definitions
 
 - **Homes** = `no_of_units` + `no_of_villas` (flats and villas as declared for the project).
-- **Due year** = the year of `project_end_date`, the register's expected end date on the edition date.
+- **Due year** = the year of `project_end_date`, the developer's end date as registered with DLD on the edition date. It is not a forecast.
 - **Finished** = `project_status` is `FINISHED`; **finished on** = `completion_date`.
 - **Unfinished** = status `ACTIVE` (shown as under construction), `NOT_STARTED`, `PENDING` (registration pending),
   `CONDITIONAL_ACTIVATING` or `FRIEZED` (frozen; the last two shown as other).

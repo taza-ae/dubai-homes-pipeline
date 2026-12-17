@@ -1,0 +1,106 @@
+{
+ "unfinished_by_due_year_status.csv": {
+  "description": "Unfinished Dubai homes by the year of their registered end date and project status. City totals; every cell covers at least 5 projects.",
+  "columns": {
+   "due_year": "Year of the registered end date (the developer's date on file, not a forecast); 2024_or_earlier, 2031_or_later or no_date",
+   "status": "under_construction, not_started, registration_pending or other_unfinished (conditional activation, frozen or merged small cells)",
+   "projects": "Projects in the cell (at least 5)",
+   "homes": "Flats + villas",
+   "flats": "Units declared",
+   "villas": "Villas declared"
+  }
+ },
+ "unfinished_by_due_year_progress.csv": {
+  "description": "Unfinished Dubai homes by the year of their registered end date and band of percent built (DLD site inspections).",
+  "columns": {
+   "due_year": "Year of the registered end date (the developer's date on file, not a forecast); 2024_or_earlier, 2031_or_later or no_date",
+   "percent_built": "Band of DLD's inspected percent complete: 0 (under 1%), 1-24, 25-49, 50-74, 75-99, merged bands such as 25-99, or 100",
+   "projects": "Projects in the cell (at least 5)",
+   "homes": "Flats + villas"
+  }
+ },
+ "scheduled_year_outcome.csv": {
+  "description": "For each year 2015-2026, homes whose registered end date fell in it and how many were finished by that year end and by the edition date. Past shares are inflated because the register rewrites end dates of finished projects.",
+  "columns": {
+   "scheduled_year": "Year of the current registered end date",
+   "dates_from": "First end date covered",
+   "dates_to": "Last end date covered (for the edition year, the day before the edition)",
+   "projects": "Projects dated in the year",
+   "homes_scheduled": "Their homes (flats + villas)",
+   "homes_finished_by_year_end": "Homes in those projects finished on or before 31 December of the year",
+   "share_finished_by_year_end": "homes_finished_by_year_end over homes_scheduled (fraction)",
+   "homes_finished_by_edition": "Homes in those projects finished by the edition date",
+   "share_finished_by_edition": "homes_finished_by_edition over homes_scheduled (fraction)",
+   "homes_unfinished_at_edition": "Homes in those projects not finished on the edition date",
+   "finished_projects": "Projects of the year that are finished",
+   "share_finished_projects_due_date_equals_completion_date": "Share of those finished projects whose end date is the same day as their completion date: a sign the date was rewritten (fraction)"
+  }
+ },
+ "current_year_by_due_month.csv": {
+  "description": "Homes with a registered end date in each month of 2026 up to the edition, and how many were finished by 1 December 2026.",
+  "columns": {
+   "due_month": "Month of the registered end date (YYYY-MM)",
+   "projects": "Projects dated that month",
+   "homes_scheduled": "Their homes",
+   "homes_finished_by_edition": "Homes finished by the edition date",
+   "share_finished_by_edition": "The previous column over homes_scheduled (fraction)"
+  }
+ },
+ "finished_by_year.csv": {
+  "description": "Homes finished in Dubai each year since 2010, by the register's completion date, and how many of them were dated that same year.",
+  "columns": {
+   "completion_year": "Year of the completion date",
+   "counted_to": "Last day counted",
+   "projects": "Finished projects",
+   "homes_finished": "Their homes",
+   "of_which_dated_same_year": "Homes in projects whose end date is in the same year",
+   "of_which_dated_other_year_or_undated": "The rest",
+   "share_projects_due_date_equals_completion_date": "Share of projects whose end date equals the completion date (fraction)"
+  }
+ },
+ "past_due_now.csv": {
+  "description": "Projects under construction whose registered end date has passed, by how late, with their homes and median percent built.",
+  "columns": {
+   "lateness": "under_1_year, 1_to_2_years, over_2_years past the registered end date; all_past_date; no_date_on_file; all_under_construction",
+   "projects": "Projects under construction in the group",
+   "homes": "Their homes",
+   "median_percent_built": "Median of DLD's percent complete across those projects"
+  }
+ },
+ "scenarios_2027.csv": {
+  "description": "Scenarios for the unfinished homes dated 2027, each a share with its stated assumption. Not a forecast.",
+  "columns": {
+   "scenario": "A to E",
+   "assumption": "What is assumed",
+   "share_of_dated_homes": "Share of the unfinished homes dated 2027 (fraction)",
+   "homes_rounded": "That share of the homes, rounded to the thousand"
+  }
+ },
+ "summary.json": {
+  "description": "Headline counts, the register edition date, the number of projects in the source file and its SHA-256"
+ },
+ "METHOD.md": {
+  "description": "How every table is counted, and the limits of the register"
+ },
+ "DATA-DICTIONARY.md": {
+  "description": "Every column of every file"
+ },
+ "FACTS.md": {
+  "description": "Ten short facts with their source file"
+ },
+ "LICENSE.md": {
+  "description": "Licences: Dubai Data portal Open Data Licence for the data, CC BY 4.0 for text and charts"
+ },
+ "NOTICE": {
+  "description": "Credit line and where this edition comes from"
+ },
+ "CHANGELOG.md": {
+  "description": "Changes by release"
+ },
+ "CITATION.cff": {
+  "description": "How to cite this dataset"
+ },
+ "llms.txt": {
+  "description": "Short guide for AI assistants that read this dataset"
+ }
+}

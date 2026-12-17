@@ -2,6 +2,7 @@
 
 Source for all: Dubai Land Department projects register, edition of 1 December 2026, counted by Taza
 (https://taza.ae), dubai-homes-pipeline. "Homes" = flats + villas declared per project.
+"Registered end date" = the developer's date on file with DLD, not a forecast.
 
 1. 110,445 unfinished homes in 443 projects carried a registered end date in 2027 (1 December 2026).
 2. Of those 2027 homes, 97,778 were in projects under construction and 14,576 in projects at least 50% built.

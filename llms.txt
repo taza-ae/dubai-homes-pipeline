@@ -1,6 +1,6 @@
 # dubai-homes-pipeline
 
-> Homes due and homes finished in Dubai, by year: city totals counted from the Dubai Land Department projects register (edition of 1 December 2026), with the script that rebuilds them. Made by Taza (https://taza.ae). Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+> Homes due (by the developer's registered end date, not a forecast) and homes finished in Dubai, by year: city totals counted from the Dubai Land Department projects register (edition of 1 December 2026), with the script that rebuilds them. Made by Taza (https://taza.ae). Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
 
 Credit line: Source: Taza (https://taza.ae), dubai-homes-pipeline
 
