@@ -1,7 +1,7 @@
 {
   "name": "dubai-homes-pipeline",
   "github": "taza-ae/dubai-homes-pipeline",
-  "doi": "",
+  "doi": "10.5281/zenodo.25319044",
   "title": "Dubai Homes Due and Homes Finished by Year",
   "subtitle": "New Dubai homes by registered end year, status and progress, DLD register",
   "pretty_name": "Dubai homes pipeline",

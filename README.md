@@ -4,6 +4,8 @@
 
 # Dubai homes pipeline: homes due and homes finished, by year
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25319044.svg)](https://doi.org/10.5281/zenodo.25319044)
+
 How many new homes are due in Dubai each year (by the developer's registered end date, not a forecast), and how many
 actually get finished, counted from the Dubai Land Department (DLD) projects register. City totals by year, status and
 how far built, with the script that rebuilds every figure from one open file.
@@ -150,6 +152,7 @@ repeat.
 
 ## Also on
 
+[Zenodo](https://doi.org/10.5281/zenodo.25319044) ·
 [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-homes-pipeline) ·
 [Kaggle](https://www.kaggle.com/datasets/tazaae/dubai-homes-pipeline)
 
@@ -174,6 +177,7 @@ repeat.
   year         = {2026},
   publisher    = {GitHub},
   url          = {https://github.com/taza-ae/dubai-homes-pipeline},
+  doi          = {10.5281/zenodo.25319044},
   note         = {Data: Dubai Land Department projects register, edition of 1 December 2026}
 }
 ```

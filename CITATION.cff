@@ -15,6 +15,7 @@ version: "1.0.1"
 date-released: "2026-12-17"
 url: "https://taza.ae/"
 repository-code: "https://github.com/taza-ae/dubai-homes-pipeline"
+doi: "10.5281/zenodo.25319044"
 license-url: "https://data.dubai/"
 keywords:
   - Dubai
