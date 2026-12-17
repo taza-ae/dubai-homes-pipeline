@@ -154,11 +154,15 @@ Hugging Face and Kaggle editions are planned; links will be added here when they
 
 ## More open data from Taza
 
-- [`dubai-net-rental-yields`](https://github.com/taza-ae/dubai-net-rental-yields): net rental yields by Dubai area, after costs
-- [`dubai-growth`](https://github.com/taza-ae/dubai-growth): population and building permits by community
-- [`dubai-open-property-data`](https://github.com/taza-ae/dubai-open-property-data): a guide to Dubai's open property data
-- [`dubai-property-codes`](https://github.com/taza-ae/dubai-property-codes): the code lists behind DLD files
-- The full library: [github.com/taza-ae](https://github.com/taza-ae)
+- [Dubai growth](https://github.com/taza-ae/dubai-growth): residents and building permits of every community, year
+  by year
+- [Dubai's official price and rent indices](https://github.com/taza-ae/dubai-official-indices): the published home
+  price and rent indices in one tidy table
+- [Dubai's AED 2 million line](https://github.com/taza-ae/dubai-golden-visa-line): registered home sales just above
+  and just below the Golden Visa threshold, year by year
+- [Dubai's open property data: a field guide](https://github.com/taza-ae/dubai-open-property-data): where the
+  official registers are, what their columns mean and what to watch for
+- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
 
 ## How to cite
 
