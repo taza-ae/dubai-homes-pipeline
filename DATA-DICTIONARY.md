@@ -18,7 +18,7 @@ in `summary.json` (`register_edition`).
 | Column | Meaning |
 |---|---|
 | `due_year` | As above |
-| `percent_built` | Band of DLD's inspected percent complete: `0` (under 1%), `1-24`, `25-49`, `50-74`, `75-99`; merged bands such as `25-99`; `100` where an unfinished project shows 100% |
+| `percent_built` | Band of DLD's inspected percent complete: `0` (under 1%), `1-24`, `25-49`, `50-74`, `75-99`; merged bands such as `25-99`; `100` where an unfinished project shows 100% (in this edition only inside the merged band `75-100`) |
 | `projects`, `homes` | As above |
 
 ## scheduled_year_outcome.csv

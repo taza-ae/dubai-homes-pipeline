@@ -14,7 +14,7 @@
   "description": "Unfinished Dubai homes by the year of their registered end date and band of percent built (DLD site inspections).",
   "columns": {
    "due_year": "Year of the registered end date (the developer's date on file, not a forecast); 2024_or_earlier, 2031_or_later or no_date",
-   "percent_built": "Band of DLD's inspected percent complete: 0 (under 1%), 1-24, 25-49, 50-74, 75-99, merged bands such as 25-99, or 100",
+   "percent_built": "Band of DLD's inspected percent complete: 0 (under 1%), 1-24, 25-49, 50-74, 75-99, merged bands such as 25-99, or 100 (in this edition only inside the merged band 75-100)",
    "projects": "Projects in the cell (at least 5)",
    "homes": "Flats + villas"
   }
