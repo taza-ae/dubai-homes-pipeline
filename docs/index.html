@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dubai homes due and homes finished, by year | Taza</title>
 <meta name="description" content="How many new homes are due in Dubai each year, and how many get finished, counted from the Dubai Land Department projects register. City totals, scenarios, open data by Taza.">
+<meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://taza-ae.github.io/dubai-homes-pipeline/">
 <style>
 :root{color-scheme:light;--bg:#f6f8fa;--card:#ffffff;--ink:#14202b;--ink2:#5b6b7a;--grid:#e3e8ed;--line:#d4dbe2;
@@ -34,6 +35,14 @@ details summary{cursor:pointer;color:var(--ink2);font-size:14px;margin-top:6px}
 a{color:var(--s1)}footer{font-size:14px;color:var(--ink2);margin-top:28px}
 .bar{transition:y .6s cubic-bezier(.2,.8,.2,1),height .6s cubic-bezier(.2,.8,.2,1)}
 @media (prefers-reduced-motion:reduce){.bar{transition:none}}
+
+.map-note{margin:24px 0 18px;border-inline-start:4px solid #36ae99;border-radius:10px;background:rgba(74,173,154,.10);padding:16px 20px;line-height:1.55;font-size:16px;text-align:start;overflow-wrap:anywhere}
+.map-note h2{color:inherit;font-size:1.13em;line-height:1.3;letter-spacing:-.02em;margin:0 0 7px}
+.map-note p{margin:0;color:inherit;font-size:inherit}
+.map-note a{color:inherit;text-decoration:underline;text-underline-offset:3px;font-weight:600}
+.map-note a:hover{text-decoration-thickness:2px}
+html[lang=ar] .map-note [lang=en],html:not([lang=ar]) .map-note [lang=ar]{display:none}
+@media print{.map-note{display:none}}
 </style>
 </head>
 <body>
@@ -79,13 +88,17 @@ a{color:var(--s1)}footer{font-size:14px;color:var(--ink2);margin-top:28px}
     <li><b>Due</b> means the end date a project carries in the Dubai Land Department register on the file date. It is the developer's registered date, not a forecast, and it is replaced when a project gets more time. The register keeps no old dates.</li>
     <li><b>Homes</b> are the flats and villas declared for each project. A few are hotel rooms, offices or shops that the register counts as units.</li>
     <li>Projects with a cancellation date on file are left out (<span id="canc"></span>). Projects that list no homes count as zero.</li>
-    <li>Figures are city totals. We publish no project, developer or area lists.</li>
-    <li>Taza helps let and sell homes in Dubai, so we have an interest in how new supply is read. These are plain counts from one open file that anyone can repeat with the script in the repository.</li>
+    <li>Figures are city totals. I publish no project, developer or area lists.</li>
+    <li>I help let and sell homes in Dubai through Taza, so I have an interest in how new supply is read. These are plain counts from one open file that anyone can repeat with the script in the repository.</li>
   </ul>
 </section>
 
+<aside class="map-note">
+<h2>When does an island become a neighbourhood?</h2>
+<p>I first picked out Palm Jumeirah in the annual satellite record in 2003. The first residents arrived in 2006. I keep <a href="https://taza.ae/open-data/dubai-islands/">the dates I first saw dry land</a> separate from housing completions. In <a href="https://taza.ae/open-data/dubai-coastline/">my coastline timeline</a> I can follow the shape of the shore between those dates.</p>
+</aside>
 <footer>
-  <p>Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city. <a href="https://taza.ae/">taza.ae</a> · <a href="https://taza.ae/buy/">Buying a home in Dubai</a> · <a href="https://taza.ae/research/">Research</a> · <a href="https://taza.ae/data-sources/">Data sources</a></p>
+  <p>I build the Taza property map and publish my data and tools for Dubai. <a href="https://taza.ae/">taza.ae</a> · <a href="https://taza.ae/buy/">Buying a home in Dubai</a> · <a href="https://taza.ae/research/">Research</a> · <a href="https://taza.ae/data-sources/">Data sources</a></p>
   <p>Data: Dubai Land Department, projects register, under the Dubai Data portal's Open Data Licence. Text and charts: CC BY 4.0. Credit: <i>Source: Taza (https://taza.ae), dubai-homes-pipeline</i>. For developer-level on-time records see <a href="https://dubaiunpacked.com/articles/dubai-developers-on-time-delivery-record">Dubai Unpacked</a>.</p>
 </footer>
 </main>
