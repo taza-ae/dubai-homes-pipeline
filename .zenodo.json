@@ -1,7 +1,7 @@
 {
   "title": "Dubai homes pipeline: homes due and homes finished, by year",
   "upload_type": "dataset",
-  "description": "<p>City totals of new homes in Dubai by registered end year, status and percent built, and how many homes of each scheduled year were finished, counted from the Dubai Land Department projects register, with the script that rebuilds every figure from that one open file.</p><p>Data under the Dubai Data portal's Open Data Licence; text and charts CC BY 4.0; code MIT. The Dubai Land Department has not reviewed or endorsed this work.</p><p><a href=\"https://taza.ae/\">Taza</a> is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.</p>",
+  "description": "<p>City totals of new homes in Dubai by registered end year, status and percent built, and how many homes of each scheduled year were finished, counted from the Dubai Land Department projects register, with the script that rebuilds every figure from that one open file.</p><p>Data under the Dubai Data portal's Open Data Licence; text and charts CC BY 4.0; code MIT. The Dubai Land Department has not reviewed or endorsed this work.</p><p><a href=\"https://taza.ae/\">Taza</a>: the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.</p>",
   "creators": [
     {
       "name": "Taza"
