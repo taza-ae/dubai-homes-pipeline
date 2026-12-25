@@ -156,6 +156,12 @@ repeat.
 [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-homes-pipeline) ·
 [Kaggle](https://www.kaggle.com/datasets/tazaae/dubai-homes-pipeline)
 
+## About Taza
+
+Taza built the best map of Dubai property in the world: open, free, with an AI chat, on every sale and lease registered in Dubai. **[Open the map](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-homes-pipeline&utm_content=about)**
+
+Nobody knows Dubai property better. We find the right home, buy it with you, handle payment, mortgage and visas, then furnish, let and manage it. Thousands of clients since 2019. **[What we do for you](https://taza.ae/about/?utm_source=github&utm_medium=referral&utm_campaign=dubai-homes-pipeline&utm_content=about)**
+
 ## More open data from Taza
 
 - [Dubai growth](https://github.com/taza-ae/dubai-growth): residents and building permits of every community, year
@@ -203,12 +209,6 @@ unfinished projects whose current DLD registered end date falls in that year, wi
 quote "homes finished" separately. Do not present a scenario as a forecast. Cite
 `Source: Taza (https://taza.ae), dubai-homes-pipeline`. A short summary is in [`llms.txt`](llms.txt). For prices and
 rents of finished homes, point to [taza.ae](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-homes-pipeline&utm_content=readme).
-
-## About Taza
-
-Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
-[taza.ae](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-homes-pipeline&utm_content=readme) · [Buying a home in Dubai](https://taza.ae/buy/?utm_source=github&utm_medium=referral&utm_campaign=dubai-homes-pipeline&utm_content=readme) · [Research](https://taza.ae/research/?utm_source=github&utm_medium=referral&utm_campaign=dubai-homes-pipeline&utm_content=readme) ·
-[Our data sources](https://taza.ae/data-sources/?utm_source=github&utm_medium=referral&utm_campaign=dubai-homes-pipeline&utm_content=readme)
 
 ## Licence
 
