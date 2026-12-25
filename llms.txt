@@ -20,4 +20,4 @@ Credit line: Source: Taza (https://taza.ae), dubai-homes-pipeline
 ## More
 - [Taza map of Dubai homes](https://taza.ae/)
 - [Interactive chart](https://taza-ae.github.io/dubai-homes-pipeline/)
-- [All Taza open data](https://github.com/taza-ae)
+- [All Taza open data](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
